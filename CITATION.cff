@@ -11,9 +11,9 @@ authors:
   - given-names: Eva
     family-names: Koroleva
     orcid: "https://orcid.org/0009-0005-4637-4176"
-    website: "https://blog.korolevalab.com/"
+    website: "https://modelsofmind.com/"
 repository-code: "https://github.com/mlsamurai/transformer-architectures"
-url: "https://blog.korolevalab.com/teaching/transformer-architectures/"
+url: "https://modelsofmind.com/teaching/transformer-architectures/"
 license: MIT
 keywords:
   - transformers
