@@ -9,7 +9,7 @@
 </defs>
 <rect width="760" height="330" rx="12" fill="#1A1F26"/>
 <text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">In-batch negatives: the rest of the batch is the wrong answers</text>
-<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">a batch of 64 pairs gives every title one right abstract and 63 wrong ones, for free</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">a batch of 128 pairs gives every title one right abstract and 127 wrong ones, for free</text>
 <text x="14.0" y="94.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">abstracts →</text>
 <text x="182.0" y="98.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">BERT</text>
 <text x="272.0" y="98.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">RoBERTa</text>

@@ -76,5 +76,5 @@
 <text x="596.0" y="308.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">in</text>
 <text x="636.0" y="308.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">a</text>
 <text x="456.0" y="336.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">a row predicts, its columns are what it</text>
-<text x="456.0" y="354.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">may look at; pale cells are masked out</text>
+<text x="456.0" y="354.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">may look at; faint cells are masked out</text>
 </svg>
