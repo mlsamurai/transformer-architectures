@@ -13,7 +13,7 @@
 <rect x="14.0" y="74.0" width="130.0" height="44.0" rx="9" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
 <text x="79.0" y="100.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#8A5508" xml:space="preserve">rarity</text>
 <text x="162.0" y="93.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#1D2430">IDF(word)</text>
-<text x="162.0" y="112.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">a word in every paper, like &#x27;model&#x27;, is worth almost nothing</text>
+<text x="162.0" y="112.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">a word in thousands of papers, like &#x27;model&#x27;, is worth little</text>
 <rect x="14.0" y="136.0" width="130.0" height="44.0" rx="9" fill="#E1F3F0" stroke="#0F8C7E" stroke-width="1.5"/>
 <text x="79.0" y="162.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">repetition</text>
 <text x="162.0" y="155.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#1D2430">tf · (k1 + 1) / (tf + k1 · …)</text>
