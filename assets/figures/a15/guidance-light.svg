@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="Classifier-free guidance as arrows. From the noisy picture one arrow shows the network&#x27;s answer without a class, another its answer for a monarch. The difference between them is multiplied by g and added to the first, so that with g = 4 the final direction points far beyond the monarch arrow">
+<title>Classifier-free guidance as arrows. From the noisy picture one arrow shows the network&#x27;s answer without a class, another its answer for a monarch. The difference between them is multiplied by g and added to the first, so that with g = 4 the final direction points far beyond the monarch arrow</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6575"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C27A0E"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F8C7E"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D23F57"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A55D8"/></marker>
+</defs>
+<rect width="760" height="300" rx="12" fill="#FFFFFF"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#1D2430">Guidance goes further in the direction of the class than the network suggests</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">the two answers differ a little, and that little is multiplied by g</text>
+<polyline points="90.0,200.0 330.0,236.0" fill="none" stroke="#5B6575" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="90.0,200.0 344.0,204.0" fill="none" stroke="#6A55D8" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow-att)"/>
+<polyline points="330.0,236.0 386.0,108.0" fill="none" stroke="#D23F57" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="90.0,200.0 386.0,108.0" fill="none" stroke="#D23F57" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow-dec)"/>
+<rect x="341.0" y="201.0" width="6.0" height="6.0" rx="3" fill="#6A55D8"/>
+<rect x="355.0" y="169.0" width="6.0" height="6.0" rx="3" fill="#D23F57"/>
+<rect x="369.0" y="137.0" width="6.0" height="6.0" rx="3" fill="#D23F57"/>
+<rect x="383.0" y="105.0" width="6.0" height="6.0" rx="3" fill="#D23F57"/>
+<text x="20.0" y="222.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">the noisy</text>
+<text x="20.0" y="236.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">picture</text>
+<text x="342.0" y="246.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#1D2430">no class, g = 0</text>
+<text x="358.0" y="210.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#1D2430">monarch, g = 1</text>
+<text x="400.0" y="112.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#1D2430">g = 4, a monarch and then some</text>
+<text x="470.0" y="176.0" font-family="IBM Plex Sans" font-size="20" fill="#1D2430" xml:space="preserve">ε = ε</text><text x="512.0" y="180.8" font-family="IBM Plex Sans" font-size="13" fill="#1D2430" xml:space="preserve">∅</text><text x="518.0" y="176.0" font-family="IBM Plex Sans" font-size="20" fill="#1D2430" xml:space="preserve"> + g · (ε</text><text x="585.0" y="180.8" font-family="IBM Plex Sans" font-size="13" fill="#1D2430" xml:space="preserve">c</text><text x="592.0" y="176.0" font-family="IBM Plex Sans" font-size="20" fill="#1D2430" xml:space="preserve"> − ε</text><text x="624.0" y="180.8" font-family="IBM Plex Sans" font-size="13" fill="#1D2430" xml:space="preserve">∅</text><text x="630.0" y="176.0" font-family="IBM Plex Sans" font-size="20" fill="#1D2430" xml:space="preserve"> )</text>
+</svg>
